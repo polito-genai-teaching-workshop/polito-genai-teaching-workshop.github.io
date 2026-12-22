@@ -1,6 +1,6 @@
 # PoliTO Community Workshop on Generative AI in University Teaching
 
-Static website for the **PoliTO Community Workshop on Generative AI in University Teaching**, taking place at Politecnico di Torino in April 2027. The workshop is organized by **AI4Teach@PoliTO 2027**, a TLLab group.
+Static website for the **PoliTO Community Workshop on Generative AI in University Teaching**, taking place at Politecnico di Torino on 7 April 2027. The workshop is organized by **AI4Teach@PoliTO 2027**, a TLLab group.
 
 ## Site structure
 
@@ -13,4 +13,4 @@ Static website for the **PoliTO Community Workshop on Generative AI in Universit
 - `css/custom.css` — responsive visual system
 - `js/site.js` — mobile navigation and current-year footer
 
-Abstract registration uses Microsoft Forms. The full-paper submission platform, exact workshop date/time, and venue are intentionally marked as forthcoming until they are confirmed.
+Abstract registration uses Microsoft Forms. The full-paper submission platform, workshop time, and venue are intentionally marked as forthcoming until they are confirmed.
